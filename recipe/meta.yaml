@@ -50,7 +50,7 @@ about:
   license: Apache-2.0
   license_file: LICENSE
   license_family: Apache
-  doc_url: https://prefecthq.github.io/prefect-aws/
+  doc_url: https://www.prefect.io/docs/integrations/prefect-aws
   dev_url: https://github.com/PrefectHQ/prefect
 
 
