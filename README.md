@@ -3,15 +3,15 @@ About prefect-aws-feedstock
 
 Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/prefect-aws-feedstock/blob/main/LICENSE.txt)
 
-Home: https://github.com/PrefectHQ/prefect-aws
+Home: https://github.com/PrefectHQ/prefect/tree/main/src/integrations/prefect-aws
 
 Package license: Apache-2.0
 
 Summary: Prefect collection of tasks and subflows to integrate with AWS
 
-Development: https://github.com/PrefectHQ/prefect-aws
+Development: https://github.com/PrefectHQ/prefect
 
-Documentation: https://prefecthq.github.io/prefect-aws/
+Documentation: https://www.prefect.io/docs/integrations/prefect-aws
 
 Current build status
 ====================
