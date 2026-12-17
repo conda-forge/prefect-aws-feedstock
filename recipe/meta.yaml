@@ -1,5 +1,5 @@
 {% set name = "prefect-aws" %}
-{% set version = "0.8.2" %}
+{% set version = "0.8.3" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/prefect_aws-{{ version }}.tar.gz
-  sha256: 2e7239750c813b968ed633a1070f6d96db341747b8dd6f912fb1a784a07ab61f
+  sha256: cf720264ca73a1eed79dee901724526d2c451d6e9e6d04bd2f28221e2c1ede36
 
 build:
   noarch: python
